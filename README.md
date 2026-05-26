@@ -16,9 +16,17 @@ const Yuri = {
 };
 ```
 
-### Futuro Desenvolvedor Back-End.
+### LICENSES AND CERTIFICATES 🏅
 
----
+<table style="background-color: #1e1e1e; border: 2px solid #ff9900; border-radius: 12px; padding: 15px;">
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=aws" width="90" height="90"/><br>
+      <strong>AWS</strong><br>
+      <small>Certified</small>
+    </td>
+  </tr>
+</table>
 
 ## 🧑🏻‍🦱 Sobre mim
 

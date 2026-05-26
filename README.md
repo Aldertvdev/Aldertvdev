@@ -16,15 +16,14 @@ const Yuri = {
 };
 ```
 
-### Futuro Desenvolvedor Front-End & Back-End.
-com foco em **Backend Web** e **Desenvolvimento de Jogos**.
+### Futuro Desenvolvedor Back-End.
 
 ---
 
 ## 🧑🏻‍🦱 Sobre mim
 
 - 😺 **Pretento ser Engenheiro de Software**
-- 🔭 **Com foco de estudo:** Phyton, Javascript, C++, Lua5.1
+- 🔭 **Com foco de estudo:** Java, Python Javascript, Lua5.1
 - 🧠 **Habilidades:** criatividade, lógica, trabalho em equipe e facilidade de aprendizado
 
 
@@ -37,16 +36,17 @@ com foco em **Backend Web** e **Desenvolvimento de Jogos**.
   
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Lua 5.1](https://img.shields.io/badge/Lua5.1-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
 </div>
 
-## 💻 Tecnologias do Backend 
+## 💻 Tecnologias do Back-end 
 
 <div align="left">
   
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 </div>
 
 ## 💻⚙️ Scripting de Gameplay
@@ -54,7 +54,6 @@ com foco em **Backend Web** e **Desenvolvimento de Jogos**.
 <div align="left">
   
 ![Lua 5.1](https://img.shields.io/badge/Lua5.1-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 </div>
 
 ## 💻 Foco Atual
@@ -64,7 +63,6 @@ com foco em **Backend Web** e **Desenvolvimento de Jogos**.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 **Desenvolvimento de Jogos / Gameplay Scripting**  
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
 
 

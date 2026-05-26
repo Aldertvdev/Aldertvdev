@@ -28,7 +28,7 @@ const Yuri = {
   </tr>
 </table>
 
-## 🧑🏻‍🦱 Sobre mim
+## 🧑🏻‍🦱 About me
 
 - 😺 **Pretento ser Engenheiro de Software**
 - 🔭 **Com foco de estudo:** Java, Python Javascript, Lua5.1
@@ -36,47 +36,33 @@ const Yuri = {
 
 
 
-## 🧑🏻‍💻 Tecnologias que uso
+## 🧑🏻‍💻 Languages I intend to use
 
-**Linguagens Principais**
+<div align="center">
 
-<div align="left">
-  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Lua 5.1](https://img.shields.io/badge/Lua5.1-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+<table style="background-color: #1e1e1e; border: 2px solid #333; border-radius: 12px; padding: 10px;">
+  <tr>
+  </tr>
+  <tr>
+    <td align="center"><strong>Backend</strong></td>
+    <td align="center"><strong>Games</strong></td>
+  </tr>
+  <tr>
+    <td><img src="https://skillicons.dev/icons?i=java,python,javascript" /></td>
+    <td><img src="https://skillicons.dev/icons?i=lua" /></td>
+  </tr>
+</table>
+
 </div>
 
-## 💻 Tecnologias do Back-end 
 
-<div align="left">
-  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-</div>
-
-## 💻⚙️ Scripting de Gameplay
-
-<div align="left">
-  
-![Lua 5.1](https://img.shields.io/badge/Lua5.1-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-</div>
-
-## 💻 Foco Atual
-
-**Backend Web**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Desenvolvimento de Jogos / Gameplay Scripting**  
+**Game Developer / Gameplay Scripting**  
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
 
 
-## 🌐 Onde me encontrar
+## 🌐 Where to find me 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yuri-gabriel-souza?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 
-⭐ Obrigada por visitar meu perfil!
+⭐ Thank you for visiting my profile. !

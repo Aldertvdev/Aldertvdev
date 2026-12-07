@@ -31,8 +31,8 @@ const Yuri = {
 ## 🧑🏻‍🦱 About me
 
 - 😺 **Pretento ser Engenheiro de Software**
-- 🔭 **Com foco de estudo:** Java, Python TypeScript, Lua5.1
-- 🧠 **Habilidades:** criatividade, lógica, trabalho em equipe e facilidade de aprendizado
+- 🔭 **Estudanto/Student:** Java, Python TypeScript, Lua5.1
+- 🧠 **Habilidades/Skills:** criatividade, lógica, trabalho em equipe e facilidade de aprendizado
 
 
 

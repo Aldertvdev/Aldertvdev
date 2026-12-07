@@ -7,7 +7,7 @@
 const Yuri = {
   age        : 18,
   location   : "Porto Seguro, BAH — Brazil",
-  languages  : "Portuguese(Native), Spain (intermediate) and Basic(English)",
+  languages  : "Portuguese(Native), Spanish (intermediate) and English (basic)",
 
   Academic
  Background : "CETIPS", 

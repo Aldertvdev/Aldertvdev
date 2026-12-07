@@ -49,7 +49,7 @@ const Yuri = {
   </tr>
   <tr>
     <td><img src="https://skillicons.dev/icons?i=java,python,javascript" /></td>
-    <td><img src="https://skillicons.dev/icons?i=lua" /></td>
+    <td><img src="https://skillicons.dev/icons?i=lua,robloxstudio" /></td>
   </tr>
 </table>
 
